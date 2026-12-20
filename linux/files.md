@@ -85,7 +85,7 @@ Sterge toate documentele de un anume tip din directorul curent (ex: .tmp)
 ```bash
 rm *.tmp
 ```
-### Pentru a avea ceva reversibil, intalezi: `trash-cli`
+### Pentru a avea ceva reversibil, instalezi: `trash-cli`
 Instalare:
 ```bash
 sudo apt install trash-cli
