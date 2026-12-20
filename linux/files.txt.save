@@ -9,6 +9,4 @@ echo "Hello world!" > filename.txt
 > filename.txt
 ** Redirect operator
 ** Creaza instant un empty file
-Use >> instead of > to append without overwriting existing content
-
-
+Use >> instead of > to append without overwriting existing co
