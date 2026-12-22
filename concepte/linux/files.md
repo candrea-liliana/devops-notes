@@ -1,3 +1,9 @@
+---
+tags:
+  - linux-files
+status: learning
+---
+
 ## Basic commands:
 
 ### 1. Creaza un .txt file:

@@ -1,0 +1,1 @@
+spre exemplu, astazi m-am straduit sa-mi fac o structura de organizare si invatare in Obsidian
